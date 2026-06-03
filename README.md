@@ -54,6 +54,7 @@ A introdução do `BatchNorm2d`. O Batch Normalization normaliza as ativações 
 
 ### C. Generalização com Dropout
 O Modelo 1 não possuía nenhum mecanismo de regularização, o que o tornava propenso a flutuações e decoreba do padrão de treino. No Modelo 2, a aplicação de uma camada de `Dropout(0.5)` antes da saída forçou a rede a desligar aleatoriamente metade de seus neurônios a cada iteração de treino. Essa "dificuldade" artificial impediu que a rede dependesse de pixels ou filtros específicos, obrigando-a a aprender características redundantes e robustas. Ao desligar o Dropout na validação, o modelo mostrou um maior poder de generalização.
+
 ---
 
 ## Como Executar o Projeto
@@ -74,5 +75,3 @@ Abra o notebook e execute todas as células em ordem. O dataset EuroSAT será ba
 Para abrir a interface web interativa e testar o modelo com novas imagens aéreas:
 
 A interface do Gradio gerará um link local (e um link público temporário `share=True`) para você arrastar qualquer imagem e ver o modelo classificar ao vivo.
-
-```
